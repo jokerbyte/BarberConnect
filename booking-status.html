@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Booking | BarberConnect</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <style>
+        .tracker-section {
+            min-height: 75vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        .tracker-card {
+            width: 100%;
+            max-width: 450px;
+            padding: 35px;
+            background: #111;
+            border: 1px solid #d4af37;
+            border-radius: 12px;
+        }
+
+        .tracker-card h1 {
+            color: #d4af37;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .tracker-card p {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .tracker-card label {
+            display: block;
+            margin: 15px 0 7px;
+        }
+
+        .tracker-card input {
+            width: 100%;
+            padding: 13px;
+            background: #1d1d1d;
+            color: white;
+            border: 1px solid #555;
+            border-radius: 6px;
+        }
+
+        .tracker-card button {
+            width: 100%;
+            margin-top: 22px;
+            padding: 14px;
+            background: #d4af37;
+            color: #111;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        #result {
+            margin-top: 20px;
+            text-align: center;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<section class="tracker-section">
+    <div class="tracker-card">
+
+        <h1>Track Your Booking</h1>
+
+        <p>Enter your booking details to check your appointment.</p>
+
+        <form id="statusForm">
+
+            <label for="booking_id">Booking ID</label>
+            <input
+    type="text"
+    id="booking_id"
+    name="booking_id"
+    placeholder="e.g. BC-0001"
+    pattern="BC-[0-9]{4,}"
+    title="Enter your reference, e.g. BC-0001"
+    required
+          >
+
+            <label for="phone">Phone Number</label>
+            <input
+                type="tel"
+                id="phone"
+                name="phone"
+                required
+                placeholder="e.g. 0712345678"
+            >
+
+            <button type="submit">Check Status</button>
+
+        </form>
+
+        <div id="result" role="status" aria-live="polite"></div>
+
+        <p>
+            <a href="index.html">Back to Home</a>
+        </p>
+
+    </div>
+</section>
+
+<script src="js/status.js" defer></script>
+
+</body>
+</html>
