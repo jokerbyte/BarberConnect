@@ -1,5 +1,5 @@
 # BarberConnect 💈
-
+[**View Live Demo**](https://barberconnect.infinityfree.me)
 A premium, full-stack barbershop booking and management
 system designed to simplify appointment scheduling.
 
