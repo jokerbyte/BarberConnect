@@ -54,3 +54,16 @@ Live and functional.
 ## Author
 
 Developed by JokerByte.
+## Project Screenshots
+
+### Homepage
+![Homepage](screenshots/homepage.jpg)
+
+### Booking Form
+![Booking Form](screenshots/booking-form.jpg)
+
+### Admin Login
+![Admin Login](screenshots/admin-login.jpg)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.jpg)
